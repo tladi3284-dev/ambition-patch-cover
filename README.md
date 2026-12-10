@@ -12,7 +12,7 @@
 - USB 패키지 검증: **PASS**
 - 실제 게임 기동/시작 메뉴 런타임 검증: **PASS**
 
-> GitHub Release의 ZIP 자산 업로드는 별도 게시 단계입니다. 이 저장소의 문서와 체크섬은 현재 검증된 v1.0.19 배포 기준을 설명합니다.
+> GitHub Release v1.0.19에 배포 ZIP 자산과 `SHA256SUMS.txt`가 업로드되어 게시·배포 중입니다([Release v1.0.19](https://github.com/tladi3284-dev/ambition-patch-cover/releases/tag/v1.0.19)). 이 저장소의 문서와 체크섬은 현재 검증된 v1.0.19 배포 기준을 설명합니다.
 
 ## 설치 및 실행
 
